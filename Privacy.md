@@ -4,7 +4,7 @@ We hate services that farm personal data, we think that's abusive. So we don't d
 
 Our option to capture what is happening on the screen is using OpenCV, an open-source library for computer vision which supports python 3.6. There may be better option to capture the game screen data, but as this was my first big project I didn't think a lot about this. Another option we think is possible is to access the game data in memory directly, but we don't know how to do that and, sincerely, we are already at 60FPS so it won't make much difference anyway.
 
-To capture your mouse-clicks or key presses we use win32api, another open-source library, which allows python to integrate services with windows. For this reason, this bot is not compatible with Linux or Mac (we didn't even test it, but it should not work anyway).
+To capture your mouse-clicks or key presses we use pywin32, another open-source library, which allows python to integrate services with windows. For this reason, this bot is not compatible with Linux or Mac (we didn't even test it, but it should not work anyway).
 
 ## What we send to our server
 
