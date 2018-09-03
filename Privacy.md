@@ -1,5 +1,3 @@
-# Privacy
-
 We hate services that farm personal data, we think that's abusive. So we don't do that. Honestly, we couldn't do it even if we wanted because big servers are expensive, don't worry then.
 
 ## How we capture data
